@@ -7,10 +7,10 @@
 Building mobile & web applications, PostgreSQL systems, and practical IT solutions from Quezon City, Philippines 🇵🇭
 
 <p>
-  <a href="https://graven1101-ship-it.github.io/n/">
+  <a href="https://graven1101.github.io/n/">
     <img src="https://img.shields.io/badge/Portfolio-Live_Site-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://graven1101-ship-it.github.io/n/cv.pdf">
+  <a href="https://graven1101.github.io/n/cv.pdf">
     <img src="https://img.shields.io/badge/Resume-Download_CV-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
   </a>
   <a href="mailto:graven1101@gmail.com">
@@ -72,15 +72,15 @@ Equipped with foundational knowledge in computer systems servicing, information 
 
 ## Featured Projects
 
-### 💰 [Budget Tracker](https://github.com/graven1101-ship-it/mobileappFINAALICE) *(Mobile App · 2026)*
+### 💰 [Budget Tracker](https://github.com/graven1101/mobileappFINAALICE) *(Mobile App · 2026)*
 Personal finance and budget management mobile app built with React Native and Expo Router, featuring animated spending analytics, category budget limits with alerts, savings goals, transaction tracking, and card management.
 `React Native` `Expo` `TypeScript` `Mobile UI`
 
-### 📊 [Financial Management System](https://github.com/graven1101-ship-it/test) *(Web Dashboard · 2026)*
+### 📊 [Financial Management System](https://github.com/graven1101/test) *(Web Dashboard · 2026)*
 Multi-module financial operations and accounting web portal covering General Ledger, Accounts Payable, Accounts Receivable, Disbursement, Collection, Budget, and Tax Management with interactive Recharts visualizations and authentication flows.
 `React` `TypeScript` `Vite` `Tailwind CSS` `Recharts`
 
-### 🚨 [SOS Emergency](https://github.com/graven1101-ship-it/sosemerhe) *(Mobile App · 2025)*
+### 🚨 [SOS Emergency](https://github.com/graven1101/sosemerhe) *(Mobile App · 2025)*
 Emergency response mobile application built with React Native and Expo, featuring a 10-second haptic SOS countdown trigger, one-tap emergency hotline directory, emergency contacts, and real-time safety updates.
 `React Native` `Expo` `JavaScript` `Mobile App`
 
@@ -88,11 +88,11 @@ Emergency response mobile application built with React Native and Expo, featurin
 Appointment management system developed to streamline day-to-day bookings, customer scheduling, and queue operations for Bong D' Barbershop. Led the development team as Team Leader Programmer *(contract available for verification upon request)*.
 `Appointment System` `PostgreSQL` `JavaScript` `Team Lead`
 
-### 🗄️ [Neon PostgreSQL Tester](https://github.com/graven1101-ship-it/testcon) *(Database Utility · 2025)*
+### 🗄️ [Neon PostgreSQL Tester](https://github.com/graven1101/testcon) *(Database Utility · 2025)*
 Diagnostic web utility built with Node.js, Express, and `pg` to verify Neon cloud PostgreSQL connections, inspect server version and timestamps, and list active public schema tables.
 `PostgreSQL` `Node.js` `Express` `Neon DB`
 
-### 🌐 [Personal Portfolio](https://graven1101-ship-it.github.io/n/) *(Web App · 2026)* — [Source](https://github.com/graven1101-ship-it/n)
+### 🌐 [Personal Portfolio](https://graven1101.github.io/n/) *(Web App · 2026)* — [Source](https://github.com/graven1101/n)
 Interactive personal portfolio featuring an animated loading screen, particle background, light/dark theme toggle, interactive certificate modal viewer, project carousels, and downloadable resume — deployed via GitHub Actions and GitHub Pages.
 `React 18` `Vite` `Framer Motion` `GitHub Pages`
 
@@ -122,7 +122,7 @@ Interactive personal portfolio featuring an animated loading screen, particle ba
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=graven1101-ship-it&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=graven1101&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 </div>
 
 ---
@@ -130,7 +130,7 @@ Interactive personal portfolio featuring an animated loading screen, particle ba
 ## Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=graven1101-ship-it&theme=tokyo-night" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=graven1101&theme=tokyo-night" alt="GitHub Activity Graph" />
 </div>
 
 ---
@@ -140,10 +140,10 @@ Interactive personal portfolio featuring an animated loading screen, particle ba
 I'm open to IT internships, junior developer roles, and collaborative mobile/web projects.
 
 <p align="center">
-  <a href="https://graven1101-ship-it.github.io/n/">Portfolio</a> •
-  <a href="https://graven1101-ship-it.github.io/n/cv.pdf">Resume (PDF)</a> •
+  <a href="https://graven1101.github.io/n/">Portfolio</a> •
+  <a href="https://graven1101.github.io/n/cv.pdf">Resume (PDF)</a> •
   <a href="mailto:graven1101@gmail.com">Email</a> •
-  <a href="https://github.com/graven1101-ship-it">GitHub</a>
+  <a href="https://github.com/graven1101">GitHub</a>
 </p>
 
 ---
