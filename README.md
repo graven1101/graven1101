@@ -1,222 +1,157 @@
-## Hi there 👋
-# Hi, I'm Raven 👋
-
-🎓 IT Student from Quezon City
-
-💻 Currently learning:
-- React Native
-- Flutter
-- Kotlin
-
-🚀 Projects:
-- Cashew Budget Management App
-
-📫 Contact:
-- GitHub: https://github.com/graven1101-ship-it
-
-
 <div align="center">
 
-# Hi, I'm Issam Sensi 👋
+# Hi, I'm Raven Vincent M. Gutierrez 👋
 
-### AI Software Engineer • Full-Stack Developer • Backend & Automation
+### BS Information Technology Student • Mobile & Web Developer • TESDA NC II Certified
 
-Building intelligent software, scalable backend systems, and AI-powered SaaS applications from Morocco 🇲🇦
+Building mobile & web applications, PostgreSQL systems, and practical IT solutions from Quezon City, Philippines 🇵🇭
 
 <p>
-<a href="https://issamsensi.com">
-<img src="https://img.shields.io/badge/Portfolio-issamsensi.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/issam-amghar-406b3a228">
-<img src="https://img.shields.io/badge/LinkedIn-Issam_Sensi-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:issamsensi@gmail.com">
-<img src="https://img.shields.io/badge/Email-issamsensi@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+  <a href="https://graven1101-ship-it.github.io/n/">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://graven1101-ship-it.github.io/n/cv.pdf">
+    <img src="https://img.shields.io/badge/Resume-Download_CV-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
+  <a href="mailto:graven1101@gmail.com">
+    <img src="https://img.shields.io/badge/Email-graven1101%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Software;Backend+Architecture+%26+Automation;NestJS+%7C+React+%7C+Python;Always+Learning.+Always+Building." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3500&pause=1000&center=true&vCenter=true&width=700&lines=I+Build+Mobile+%26+Web+Apps;PostgreSQL+%26+Full-Stack+Systems;React+Native+%7C+React+%7C+Python+%7C+PostgreSQL;BSIT+Student+%7C+TESDA+NC+II+Certified" alt="Typing SVG" />
 
 </div>
 
 ---
 
-# About Me
+## About Me
 
-I'm an AI and Full-Stack developer from Morocco, currently completing a Licence d'Excellence en Intelligence Artificielle at Faculté des Sciences Ben M'Sick (FSBM), Hassan II University in Casablanca.
+I'm **Raven Vincent M. Gutierrez**, a BS Information Technology student (**Major in Information Management**) at **Bestlink College of the Philippines** (Novaliches, Quezon City) and a **TESDA National Certificate II** holder in **Computer Systems Servicing**.
 
-I enjoy designing scalable architectures, integrating LLMs into real-world products, and turning ideas into production-ready applications — spanning NLP, deep learning, computer vision, and backend/automation systems.
+Equipped with foundational knowledge in computer systems servicing, information technology, and business management, I enjoy building practical mobile apps, web dashboards, and database-backed systems — with a strong willingness to learn, adapt, and grow as a developer.
 
-I completed an AI internship at **CodeAlpha**, where I built a multilingual translator with API + LLM fallback, an NLP-powered chatbot, and an LSTM-based music generator, alongside other deep learning models.
-
-Currently I'm focused on:
-
-- 🤖 AI-powered SaaS platforms
-- 🧠 NLP, deep learning & LLM-integrated agents
-- ⚙️ Backend architecture with NestJS
-- 📊 Intelligent dashboards
-- 🔄 Workflow automation
-- 🐳 Docker & deployment
+- 🎓 Studying **BS Information Technology (Information Management)** at Bestlink College of the Philippines *(2023 – Present)*
+- 💻 Completed **IT On-the-Job Training (2026)** at the **Singapore Institute of Multidisciplinary Professions**, covering computer systems, programming, AI coding, and cybersecurity fundamentals
+- 👥 Served as **Team Leader Programmer (2025)** for the **Bong D' Barbershop** appointment management system
+- 🌱 Currently focused on **React Native**, **React & TypeScript**, **Python**, **PostgreSQL**, and **AI fundamentals**
+- 🤝 Open to **IT internships**, **junior developer roles**, and **collaborative projects**
 
 ---
 
-# Tech Stack
+## Tech Stack
 
-## Languages
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-## Frontend
+### Mobile & Frontend
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
+### Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Neon DB](https://img.shields.io/badge/Neon_DB-00875A?style=for-the-badge)
 
-## Backend
-
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-![FastAPI](https://img.shields.io/badge/FastAPI-124D1C?style=for-the-badge)
-
-## AI, Machine Learning & Data
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
-![Keras](https://img.shields.io/badge/Keras-FF0000?style=for-the-badge)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-4B8BBE?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F61?style=for-the-badge)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge)
-
-## Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite)
-
-## DevOps & Tools
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge)
+### Tools, Systems & Foundations
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Computer Systems Servicing](https://img.shields.io/badge/Computer_Systems_Servicing-0F766E?style=for-the-badge)
+![Azure AI Fundamentals](https://img.shields.io/badge/Azure_AI_Fundamentals-0078D4?style=for-the-badge)
+![Cybersecurity Basics](https://img.shields.io/badge/Cybersecurity_Basics-4F46E5?style=for-the-badge)
 
 ---
 
-# Featured Projects
+## Featured Projects
 
-### 🤖 Multi-Agent AI Learning System *(Hackathon Project)*
-A multi-agent AI system for automated learning and content generation, coordinating multiple LLM-driven agents toward a shared task pipeline.
-`AI Agents` `LLMs` `Python`
+### 💰 [Budget Tracker](https://github.com/graven1101-ship-it/mobileappFINAALICE) *(Mobile App · 2026)*
+Personal finance and budget management mobile app built with React Native and Expo Router, featuring animated spending analytics, category budget limits with alerts, savings goals, transaction tracking, and card management.
+`React Native` `Expo` `TypeScript` `Mobile UI`
 
-### 🌍 Multilingual AI Translator
-Translation system combining external translation APIs with an LLM fallback layer to improve accuracy on edge cases and low-resource phrasing.
-`NLP` `LLM Integration` `Python`
+### 📊 [Financial Management System](https://github.com/graven1101-ship-it/test) *(Web Dashboard · 2026)*
+Multi-module financial operations and accounting web portal covering General Ledger, Accounts Payable, Accounts Receivable, Disbursement, Collection, Budget, and Tax Management with interactive Recharts visualizations and authentication flows.
+`React` `TypeScript` `Vite` `Tailwind CSS` `Recharts`
 
-### 💬 NLP Mental Health Support Chatbot
-A chatbot that uses semantic similarity matching to understand user input and provide supportive, contextually relevant responses.
-`NLP` `Semantic Search` `Python`
+### 🚨 [SOS Emergency](https://github.com/graven1101-ship-it/sosemerhe) *(Mobile App · 2025)*
+Emergency response mobile application built with React Native and Expo, featuring a 10-second haptic SOS countdown trigger, one-tap emergency hotline directory, emergency contacts, and real-time safety updates.
+`React Native` `Expo` `JavaScript` `Mobile App`
 
-### 🎼 LSTM Classical Music Generator
-A deep learning model trained on classical compositions that generates original MIDI music in a similar style, using sequence modeling.
-`Deep Learning` `LSTM` `TensorFlow/Keras`
+### 💈 Bong D' Barbershop *(School Project · Team Leader Programmer · 2025)*
+Appointment management system developed to streamline day-to-day bookings, customer scheduling, and queue operations for Bong D' Barbershop. Led the development team as Team Leader Programmer *(contract available for verification upon request)*.
+`Appointment System` `PostgreSQL` `JavaScript` `Team Lead`
 
-### 💧 WATERMAN
-ML-powered Android app that automates water meter management for ONEP (Morocco's national water utility) — OCR meter reading via Google ML Kit, SQLite storage, and automated PDF invoice generation.
-`Java` `Android` `ML Kit OCR` `SQLite`
+### 🗄️ [Neon PostgreSQL Tester](https://github.com/graven1101-ship-it/testcon) *(Database Utility · 2025)*
+Diagnostic web utility built with Node.js, Express, and `pg` to verify Neon cloud PostgreSQL connections, inspect server version and timestamps, and list active public schema tables.
+`PostgreSQL` `Node.js` `Express` `Neon DB`
 
-### 🏨 Hotel Management System
-Full-stack hotel management platform with a booking engine, admin dashboard, and integrated payment processing.
-`Full-Stack` `Booking Engine` `Payments`
-
----
-
-# More Projects
-
-- **EcoStage** — e-commerce platform with product catalog, shopping cart, and admin panel (PHP, MySQL backend, responsive UI).
-- **CNN Fashion-MNIST Classifier** — image classification model trained on the Fashion-MNIST dataset.
-- **Spam/Ham Email Classifier** — Naive Bayes model for email spam classification.
-- **[Matrices](https://github.com/issamsensi/matrices)** — deployed Flask + NumPy web app for linear algebra (SVD, QR decomposition, eigenvalues).
-- **[numpy-image-processing](https://github.com/issamsensi/numpy-image-processing)** — image processing library built from scratch on NumPy/Matplotlib.
-- **[CS50 Final Project — Unlimited Shooter](https://github.com/issamsensi/CS50_FINAL_PROJECT)** — 2D shooter (Pygame) + promotional Flask website.
-- **[todo-list-js](https://github.com/issamsensi/todo-list-js)** — keyboard-first to-do list app with local persistence.
-- **[AutoWallpaper](https://github.com/issamsensi/AutoWallpaper)** — cross-platform (Linux/Windows) wallpaper rotation tool.
+### 🌐 [Personal Portfolio](https://graven1101-ship-it.github.io/n/) *(Web App · 2026)* — [Source](https://github.com/graven1101-ship-it/n)
+Interactive personal portfolio featuring an animated loading screen, particle background, light/dark theme toggle, interactive certificate modal viewer, project carousels, and downloadable resume — deployed via GitHub Actions and GitHub Pages.
+`React 18` `Vite` `Framer Motion` `GitHub Pages`
 
 ---
 
-# GitHub Stats
+## Experience & Education
+
+- **IT On-the-Job Trainee** — *Singapore Institute of Multidisciplinary Professions (2026)*
+  Hands-on OJT covering computer systems, programming, AI coding, and cybersecurity fundamentals.
+- **Team Leader Programmer** — *Bong D' Barbershop Appointment System (2025)*
+  Led a school project team building an appointment and queue management system.
+- **BS Information Technology (Major in Information Management)** — *Bestlink College of the Philippines, Novaliches, Quezon City (2023 – Present)*
+- **Senior High School (With Honor)** — *Mount Carmel College of Casiguran (2019 – 2022)* — ABM & GAS strands.
+
+---
+
+## Certifications & Seminars
+
+- **National Certificate II — Computer Systems Servicing** — *TESDA (Issued Dec 16, 2025)*
+- **Azure AI Fundamentals (Microsoft AI Course)** — *TESDA Online Program (Nov 3, 2026)*
+- **Fundamentals of Artificial Intelligence** — *TESDA Online Program (Oct 19, 2026)*
+- **Marketing ME Live (Career Seminar)** — *Bestlink College of the Philippines (Oct 7, 2026)*
+- **Research Seminar** *(2025)*
+
+---
+
+## GitHub Stats
 
 <div align="center">
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=issamsensi&theme=tokyonight&hide_border=true"/>
-
+  <img src="https://streak-stats.demolab.com/?user=graven1101-ship-it&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
 </div>
 
 ---
 
-# Activity
+## Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=issamsensi&theme=tokyo-night"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=graven1101-ship-it&theme=tokyo-night" alt="GitHub Activity Graph" />
 </div>
 
 ---
 
-# Let's Connect
+## Let's Connect
 
-I'm always interested in collaborating on projects involving AI, backend systems, SaaS products, or automation.
+I'm open to IT internships, junior developer roles, and collaborative mobile/web projects.
 
 <p align="center">
-
-<a href="https://issamsensi.com">Portfolio</a> •
-<a href="https://www.linkedin.com/in/issam-amghar-406b3a228">LinkedIn</a> •
-<a href="mailto:issamsensi@gmail.com">Email</a>
-
+  <a href="https://graven1101-ship-it.github.io/n/">Portfolio</a> •
+  <a href="https://graven1101-ship-it.github.io/n/cv.pdf">Resume (PDF)</a> •
+  <a href="mailto:graven1101@gmail.com">Email</a> •
+  <a href="https://github.com/graven1101-ship-it">GitHub</a>
 </p>
 
 ---
 
 <div align="center">
 
-### Building software that solves real problems.
+### Building clean, practical software and always learning.
 
 ⭐ Thanks for visiting my profile!
 
 </div>
-**graven1101-ship-it/graven1101-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
